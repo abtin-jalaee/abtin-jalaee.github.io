@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 324" fill="none">
+  <defs>
+    <radialGradient id="bg" cx=".52" cy=".48" r=".69">
+      <stop stop-color="#395dce"/><stop offset=".52" stop-color="#142e7d"/><stop offset="1" stop-color="#09193f"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#ceffff"/><stop offset=".52" stop-color="#7adfff"/><stop offset="1" stop-color="#407cff"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="0" x2=".75" y1="0" y2="1">
+      <stop stop-color="#71cfff"/><stop offset=".61" stop-color="#366cff"/><stop offset="1" stop-color="#1838c3"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" x2=".75" y1="0" y2="1">
+      <stop stop-color="#77b1ff"/><stop offset=".58" stop-color="#3851ef"/><stop offset="1" stop-color="#1c207f"/>
+    </linearGradient>
+    <pattern id="grid" width="104" height="56" patternUnits="userSpaceOnUse" x="40" y="18">
+      <path d="M0 0l104 56m0-56L0 56" stroke="#8dbcff" stroke-opacity=".14"/>
+      <circle cx="52" cy="28" r="1.5" fill="#cce8ff" fill-opacity=".55"/>
+    </pattern>
+    <path id="plate" d="M291 55Q300 50 309 55L402 105Q413 111 402 117L309 167Q300 172 291 167L198 117Q187 111 198 105Z"/>
+    <path id="bevel" d="M192.5 111v9Q192 124 198 127L291 177Q300 182 309 177L402 127Q408 124 407.5 120v-9Z"/>
+    <linearGradient id="edge">
+      <stop stop-color="#4073ff"/><stop offset=".48" stop-color="#568cff"/><stop offset=".51" stop-color="#3356e2"/><stop offset="1" stop-color="#1327a8"/>
+    </linearGradient>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="5"/></filter>
+    <g id="dot">
+      <circle r="6" fill="#66e3ff" filter="url(#glow)"/>
+      <circle r="3" fill="#c5fdff"/>
+    </g>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h600v324H0z"/><path fill="url(#grid)" d="M0 0h600v324H0z"/>
+  <g stroke="#619aff" stroke-width="1.7">
+    <path d="M-12 242l156-84 52 28 52-28M612 46 456 130l-52-28-52 28M-12 74l104 56 52-28 104 56M612 270l-104-56-52 28-104-56"/>
+    <path opacity=".58" d="M-12 130 144 214l52-28m416-84-104 56-52-28M92 18l156 84m260 168-156-84"/>
+  </g>
+  <use xlink:href="#dot" x="144" y="158"/><use xlink:href="#dot" x="456" y="130"/><use xlink:href="#dot" x="508" y="214"/><use xlink:href="#dot" x="92" y="130"/>
+  <g transform="translate(0 94)">
+    <use xlink:href="#bevel" fill="#1d34ad"/>
+    <use xlink:href="#plate" fill="url(#base)" stroke="#7699ff" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(0 47)">
+    <use xlink:href="#bevel" fill="url(#edge)"/>
+    <use xlink:href="#plate" fill="url(#middle)" stroke="#97c9ff" stroke-width="1.5"/>
+  </g>
+  <use xlink:href="#bevel" fill="url(#edge)"/>
+  <use xlink:href="#plate" fill="url(#top)" stroke="#adebff" stroke-width="2"/>
+  <path fill="#1737ac" d="m244 116 67-36 51 27-16 9-32-17-12 7 23 12-15 8-23-12-24 12Z"/>
+</svg>
