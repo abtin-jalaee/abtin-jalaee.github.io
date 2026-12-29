@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 324" fill="none">
+  <defs>
+    <radialGradient id="sky" cx=".48" cy=".53" r=".65">
+      <stop stop-color="#53e5b9"/><stop offset=".59" stop-color="#078b81"/><stop offset="1" stop-color="#064048"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2=".43" y2="1">
+      <stop stop-color="#d2ffdf"/><stop offset=".49" stop-color="#6bf5bf"/><stop offset="1" stop-color="#21bc9d"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#0fba9b"/><stop offset=".68" stop-color="#006768"/><stop offset="1" stop-color="#003341"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#fffbc0"/><stop offset=".38" stop-color="#fffde0"/><stop offset="1" stop-color="#8effdc"/>
+    </linearGradient>
+    <g id="pine" fill="#04565a">
+      <path d="M0-66 14-31H9L19-9H3V0H-3V-9H-19L-9-31H-14Z"/>
+    </g>
+    <path id="row" d="M0 0h16v22H0ZM27 0h16v22H27ZM54 0h16v22H54Z"/>
+    <path id="pair" d="M0 0h13v22H0ZM24 0h13v22H24Z"/>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4.8"/></filter>
+    <path id="light" d="M0 0h16v22H0Z"/>
+    <g id="lit">
+      <use xlink:href="#light" fill="#ffda5d" filter="url(#glow)"/>
+      <use xlink:href="#light" fill="#fff7ad"/>
+    </g>
+    <path id="tool" fill-rule="evenodd" d="M-14-33A35 35 0 0 0-13 32L-16 113a16 16 0 1 0 32 0L13 32A35 35 0 0 0 14-33L14-5 0 4-14-5ZM0 107a6 6 0 1 1 0 12 6 6 0 0 1 0-12Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h600v324H0z"/>
+  <circle cx="293" cy="163" r="136" stroke="#baffa9" stroke-opacity=".26"/>
+  <path fill="#89ffd2" opacity=".14" d="M0 103h78q14-22 35-16 25-39 58 0 20 0 29 16Zm367 32h60q11-13 25-12 40-51 74-1 14-2 25 13Z"/>
+  <path fill="#076061" opacity=".58" d="M0 145h41v28h30v-51h44v62h25v-35h25v48h285v-34h36v31h26v-47h21v-13h34v52h33v138H0Z"/>
+  <path fill="#065357" d="M0 188q58-1 127 31t179 9q95-41 162-18t132-31v145H0Z"/>
+  <path fill="#033640" d="M0 248q110-36 208-3t229-3q66-28 163-7v89H0Z"/>
+  <use xlink:href="#pine" transform="translate(161 247) scale(1.27)"/><use xlink:href="#pine" x="444" y="245"/>
+  <ellipse cx="301" cy="266" rx="138" ry="15" fill="#061e2c" filter="url(#glow)" opacity=".72"/>
+  <g transform="translate(285 49) skewY(19)">
+    <path fill="url(#shade)" d="M-.3 0H96v161L-.3 214Z"/>
+    <path fill="#00515a" d="M0 0h96v10H0Z"/>
+    <g transform="translate(13 19)" fill="#004952">
+      <use xlink:href="#row"/><use xlink:href="#row" y="35"/><use xlink:href="#row" y="70"/><use xlink:href="#row" y="105"/>
+      <use xlink:href="#lit"/><use xlink:href="#lit" x="54" y="35"/><use xlink:href="#lit" x="27" y="35"/><use xlink:href="#lit" y="70"/><use xlink:href="#lit" y="105"/>
+    </g>
+    <path fill="#5cebb2" d="M-1-6h102V3H-1Z"/>
+  </g>
+  <g transform="translate(216 73) skewY(-19)">
+    <path fill="url(#sun)" d="M0 0h69v214L0 174Z"/>
+    <path fill="#29ba92" d="M0 0h69v10H0Z"/>
+    <use xlink:href="#pair" x="16" y="19" fill="#087477"/><path d="M40 54h13v22H40Z" fill="#087477"/>
+    <path fill="#ecffdd" d="M-5-6h74V3H-5Z"/>
+  </g>
+  <path fill="url(#shade)" d="M240 123l45 16v124l-45-8Z"/>
+  <path fill="url(#sun)" d="M187 141l53-18v132l-53-10Z"/>
+  <path fill="#efffe4" d="M183 137l57-20v9l-57 20Z"/>
+  <path fill="#50e5ab" d="M240 117l49 17v9l-49-17Z"/>
+  <g fill="#06626c" transform="translate(195 157) skewY(-12)">
+    <use xlink:href="#pair"/><use xlink:href="#pair" y="33"/>
+  </g>
+  <g transform="translate(255 151) skewY(16)">
+    <use xlink:href="#lit"/><use xlink:href="#light" y="33" fill="#003b49"/>
+  </g>
+  <path fill="#00535b" d="M202 222h22v29.97l-22-4.14Z"/>
+  <g transform="translate(391 167) rotate(43)">
+    <use xlink:href="#tool" transform="translate(0 10)" fill="#012d35" filter="url(#glow)"/>
+    <use xlink:href="#tool" transform="translate(4 5)" fill="#319f8c"/>
+    <use xlink:href="#tool" fill="url(#steel)" stroke="#efffce" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>

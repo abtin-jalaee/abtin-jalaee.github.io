@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 324" fill="none">
+  <defs>
+    <radialGradient id="night" cx=".5" cy=".46" r=".67">
+      <stop stop-color="#1abbdc"/><stop offset=".57" stop-color="#075197"/><stop offset="1" stop-color="#071936"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#fcffff"/><stop offset=".52" stop-color="#acfbff"/><stop offset="1" stop-color="#44b5ec"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#e0ffff"/><stop offset=".6" stop-color="#28e1ff"/><stop offset="1" stop-color="#1578cb"/>
+    </linearGradient>
+    <linearGradient id="pen">
+      <stop stop-color="#216ac2"/><stop offset=".31" stop-color="#13458c"/><stop offset=".74" stop-color="#071c4b"/><stop offset="1" stop-color="#182d69"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" x="12" y="18" width="72" height="72">
+      <path d="M0 36h72M36 0v72" stroke="#9ceaff" opacity=".18"/>
+      <path d="M31 36h10M36 31v10" stroke="#caffff" opacity=".6"/>
+    </pattern>
+    <pattern id="paper" patternUnits="userSpaceOnUse" x="0" y="4" width="24" height="24">
+      <path d="M1 0v24M0 1h24" stroke="#0072be" opacity=".16"/>
+    </pattern>
+    <g id="camera">
+      <rect x="-26" y="-19" width="52" height="41" rx="11" fill="#081c4f" stroke="#1764bf" stroke-width="2"/>
+      <rect x="-26" y="-21" width="52" height="39" rx="11" fill="url(#pen)" stroke="#81eaff" stroke-width="2"/>
+      <circle r="14" fill="#051a44" stroke="#509ffe" stroke-width="2"/>
+      <circle r="9" fill="#098ac4" stroke="#5ffff5" stroke-width="2"/>
+      <circle r="5" fill="#082067"/>
+      <circle cx="-3" cy="-4" r="3" fill="#fff"/>
+      <circle cx="-19" cy="-13" r="2" fill="#64ffcf"/>
+    </g>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <path fill="url(#night)" d="M0 0h600v324H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v324H0z"/>
+  <g stroke="#62eaff" stroke-opacity=".34">
+    <circle cx="300" cy="162" r="209"/><circle cx="300" cy="162" r="221" stroke-dasharray="2 9" stroke-width="5"/>
+    <path d="M0 162h600M300 0v324M8 324 300 162 592 324" stroke-dasharray="5 6"/>
+  </g>
+  <ellipse cx="300" cy="267" rx="147" ry="9" fill="#041935" filter="url(#blur)" opacity=".7"/>
+  <rect x="148" y="68" width="304" height="193" rx="16" fill="#09265d"/>
+  <rect x="148" y="65" width="304" height="188" rx="14" fill="url(#edge)" stroke="#7befff" stroke-width="2"/>
+  <rect x="156" y="73" width="288" height="172" rx="8" fill="url(#glass)" stroke="#105798" stroke-width="4"/>
+  <path d="M160 77h280v164H160Z" fill="url(#paper)"/>
+  <path d="M257 249h86l8 8H249Z" fill="#92f6ff"/>
+  <path d="M249 257h102v5H249Z" fill="#106ec6"/>
+  <path d="M148 66 304 66 338 165ZM452 66 429 182 338 165Z" fill="#0bb6ed" opacity=".23"/>
+  <path d="M148 66 338 165 452 66" stroke="#0074bb" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <use xlink:href="#camera" transform="translate(148 66) rotate(18)"/>
+  <use xlink:href="#camera" transform="translate(452 66) rotate(-18)"/>
+  <path d="M189 195C224 188 277 123 249 134S195 236 256 188Q298 153 277 193T306 178Q320 156 318 176T338 165" stroke="#0751b8" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="338" cy="165" r="23" fill="#fff" filter="url(#blur)"/>
+  <circle cx="338" cy="165" r="20" stroke="#008bb8" stroke-width="2"/>
+  <circle cx="338" cy="165" r="12" stroke="#fff" stroke-width="3"/>
+  <circle cx="338" cy="165" r="6" fill="#009cff"/>
+  <g transform="translate(338 165) rotate(65)">
+    <path d="M0 0-9-25H9Z" fill="#faffff" stroke="#104d93" stroke-width="1.5"/>
+    <path d="M0 0-4-11H4Z" fill="#021633"/>
+    <rect x="-10" y="-108" width="20" height="87" rx="6" fill="url(#pen)"/>
+    <path d="M-10-91h20v6h-20z" fill="#24ffe3"/>
+    <path d="M-5-78v39" stroke="#75ccff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

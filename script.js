@@ -102,6 +102,20 @@ if (typeof dialog.showModal === 'function') {
   }
 }
 
+const skillToggle = document.querySelector('.skill-toggle');
+const groups = Array.from(document.querySelectorAll('#skill-groups details'));
+function updateToggleLabel() {
+  skillToggle.textContent = groups.every(group => group.open) ? 'Collapse all' : 'Expand all';
+}
+skillToggle.addEventListener('click', () => {
+  const expand = !groups.every(group => group.open);
+  for (const group of groups) group.open = expand;
+  updateToggleLabel();
+});
+for (const group of groups) group.addEventListener('toggle', updateToggleLabel);
+updateToggleLabel();
+skillToggle.hidden = false;
+
 const artwork = document.querySelector('.sculpture');
 artwork.hidden = false;
 drawKnot(artwork.querySelector('canvas'));

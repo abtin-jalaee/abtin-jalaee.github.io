@@ -34,6 +34,7 @@
     </button>
     <nav aria-label="Main" id="menu">
       <a href="#projects">Projects</a>
+      <a href="#case-studies">Case studies</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
@@ -62,7 +63,7 @@
     </section>
     <section id="projects" class="block" aria-labelledby="projects-title">
       <div class="section-head">
-        <h2 id="projects-title">Selected projects</h2>
+        <h2 id="projects-title">Featured projects</h2>
         <a class="text-link" href="https://github.com/abtin-jalaee?tab=repositories">More on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
       </div>
       <div class="projects">
@@ -70,7 +71,7 @@
           <img class="art" src="assets/fraiday.svg" width="600" height="324" alt="">
           <div class="body">
             <h3>Fraiday</h3>
-            <p>I’m building a .NET library for chaining tasks across OpenAI and Mistral, with a dashboard that tracks token usage.</p>
+            <p>I’m building a .NET library to chain tasks across OpenAI and Mistral and track token usage.</p>
             <ul class="stack" aria-label="Technologies"><li>.NET 8</li><li>Next.js</li><li>Supabase</li></ul>
             <div class="more">
               <h4>Inside the project</h4>
@@ -84,7 +85,7 @@
           <img class="art" src="assets/fantasy-stories.svg" width="600" height="324" alt="">
           <div class="body">
             <h3>Fantasy Stories</h3>
-            <p>An interactive storytelling app where readers can listen to a story, generate illustrations and save stories to a personal library.</p>
+            <p>Readers can listen to stories, generate illustrations and save their favorites in a personal library.</p>
             <ul class="stack" aria-label="Technologies"><li>React</li><li>.NET</li><li>Mistral AI</li></ul>
             <div class="more">
               <h4>Inside the project</h4>
@@ -98,7 +99,7 @@
           <img class="art" src="assets/delihub.svg" width="600" height="324" alt="">
           <div class="body">
             <h3>DeliHub</h3>
-            <p>A mobile marketplace where home cooks can list dishes and manage orders. Customers can follow each order as its status changes.</p>
+            <p>Home cooks can list dishes and manage orders. Customers can follow each order in real time.</p>
             <ul class="stack" aria-label="Technologies"><li>Flutter</li><li>Firebase</li><li>Firestore</li></ul>
             <div class="more">
               <h4>Inside the project</h4>
@@ -108,7 +109,73 @@
             </div>
           </div>
         </article>
+        <article class="project" id="zahra-investments">
+          <img class="art" src="assets/zahra-investments.svg" width="600" height="324" alt="">
+          <div class="body">
+            <h3>Zahra Investments</h3>
+            <p>Residents can request repairs, answer follow-up questions and attach photos for the maintenance team.</p>
+            <ul class="stack" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
+            <div class="more">
+              <h4>Inside the project</h4>
+              <p>I built a guided form that chooses the next question based on the resident’s last answer. When a photo would help, residents can take one or select one from their phone.</p>
+              <p>I used Firebase Authentication for sign-in and Cloud Firestore for maintenance requests. Staff can filter the dashboard by status, review photos, update a repair from pending to complete and print a PDF of the request.</p>
+              <a class="text-link" href="mailto:abtin.jalaee@gmail.com?subject=Zahra%20Investments">Ask me about this app <svg aria-hidden="true"><use href="#mail"/></svg></a>
+            </div>
+          </div>
+        </article>
       </div>
+      <h2 class="additional-title" id="additional-projects">Additional projects</h2>
+      <article class="project additional" id="interactive-whiteboard">
+        <img class="art" src="assets/whiteboard.svg" width="600" height="324" alt="">
+        <div class="body">
+          <h3>Interactive Whiteboard</h3>
+          <p>A computer vision prototype that uses two camera views to locate the tip of an infrared pen on a whiteboard.</p>
+          <ul class="stack" aria-label="Technologies"><li>C++</li><li>OpenCV</li><li>Stereo vision</li></ul>
+          <div class="more">
+            <h4>Inside the project</h4>
+            <p>I used OpenCV to find the bright spot from an infrared pen in pairs of images. The challenge was matching the same point in the left and right camera views.</p>
+            <p>I experimented with camera calibration and used RANSAC to estimate how the views relate. For each point in one image, the prototype draws a line in the other image showing where the matching point should fall.</p>
+            <a class="text-link" href="https://github.com/abtin-jalaee/IWB">View C++ code <svg aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="block" id="case-studies" aria-labelledby="cases-title">
+      <h2 id="cases-title">Professional case studies</h2>
+      <article class="case split" id="van-metre">
+        <div class="outcome">
+          <p class="company">Van Metre</p>
+          <p><strong>40%</strong> less time to approve a purchase order</p>
+        </div>
+        <div class="story">
+          <h3>Keeping documents with the purchase order</h3>
+          <p>Van Metre handled roughly 1,000 purchase orders a month. Reviewers needed to see the supporting documents while deciding whether to approve each order.</p>
+          <p>I worked with the approval team to define what reviewers needed, then built the attachment feature in Blazor WebAssembly and .NET. The REST APIs connected each order in SQL Server to its files in Azure Blob Storage.</p>
+          <p>I also automated email reminders and attachment handling with Power Automate. On-time approvals increased by 25%.</p>
+        </div>
+      </article>
+      <article class="case split" id="capital-one">
+        <div class="outcome">
+          <p class="company">Capital One</p>
+          <p><strong>60%</strong> less time to detect vulnerabilities</p>
+        </div>
+        <div class="story">
+          <h3>From a GitHub finding to a Jira ticket</h3>
+          <p>The team needed to catch vulnerabilities in GitHub repositories sooner and keep track of each issue after the initial alert.</p>
+          <p>I built a Python tool that scanned the repositories and sent findings to two places. A Slack message alerted engineers right away. An automatically created Jira ticket gave them a place to track the fix without retyping the details.</p>
+        </div>
+      </article>
+      <article class="case split" id="hyosung">
+        <div class="outcome">
+          <p class="company">Hyosung America</p>
+          <p><strong>&lt;1 sec</strong> per fraud check, down from 5 seconds</p>
+        </div>
+        <div class="story">
+          <h3>Faster fraud detection for bank checks</h3>
+          <p>The fraud detection system took five seconds to evaluate a bank check. The goal was to shorten that delay without sacrificing accuracy.</p>
+          <p>I designed a serverless system and helped build it in .NET Core. Amazon API Gateway received each request and AWS Lambda ran the detection logic. The new system returned a result in under a second and improved detection accuracy.</p>
+        </div>
+      </article>
     </section>
     <section class="block split" id="experience" aria-labelledby="experience-title">
       <div>
@@ -124,28 +191,72 @@
         <article>
           <div class="job-head"><h3>Van Metre</h3><p>Jun 2024 – Sep 2025</p></div>
           <h4>.NET Developer</h4>
-          <p>I added document attachments to a purchase order system using Blazor WebAssembly, .NET APIs, Azure Blob Storage and SQL Server. It cut approval time by 40% across roughly 1,000 orders a month.</p>
+          <p>I built purchase order features, refactored .NET 8 services and expanded API integration tests with xUnit. I also prototyped a React interface for modernizing legacy screens.</p>
         </article>
         <article>
           <div class="job-head"><h3>Capital One</h3><p>Jul 2022 – Apr 2024</p></div>
           <h4>Senior Associate Software Engineer</h4>
-          <p>I built a Python tool that cut the time to detect vulnerabilities in GitHub repositories by 60%. It alerted teams in Slack and opened Jira tickets for follow-up.</p>
+          <p>I developed Python tools for repository monitoring and unit test generation. I added New Relic monitoring, wrote integration tests for AWS services and investigated production incidents.</p>
         </article>
         <article>
           <div class="job-head"><h3>Hyosung America</h3><p>Sep 2016 – Jul 2022</p></div>
           <h4>Software Engineer</h4>
-          <p>I designed and helped build a .NET check fraud detection system on AWS Lambda and API Gateway. It brought response time down from five seconds to under one second.</p>
+          <p>I built financial software in .NET and React. I deployed containerized APIs on Amazon EKS for a cash management system serving more than 50 financial institutions and implemented Windows single sign-on.</p>
         </article>
       </div>
     </section>
-    <section class="block split" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills &amp; credentials</h2>
-      <dl>
-        <div><dt>Backend</dt><dd>C#, .NET 8, ASP.NET Core, REST APIs, EF Core, Python</dd></div>
-        <div><dt>Cloud &amp; delivery</dt><dd>Azure, AWS, Docker, Kubernetes, GitHub Actions, Azure DevOps</dd></div>
-        <div><dt>Web &amp; mobile</dt><dd>Blazor WebAssembly, React, Next.js, TypeScript, Flutter</dd></div>
-        <div><dt>Data</dt><dd>SQL Server, PostgreSQL, DynamoDB, Firebase</dd></div>
-        <div><dt>AI &amp; testing</dt><dd>Azure OpenAI, Mistral, LLM evaluation, pytest, NUnit, xUnit</dd></div>
+    <section class="block" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title">Skills &amp; credentials</h2>
+        <button class="skill-toggle" type="button" aria-controls="skill-groups" hidden>Collapse all</button>
+      </div>
+      <div class="skill-groups" id="skill-groups">
+        <div>
+          <details open>
+            <summary>Languages</summary>
+            <p>C#, Python, SQL, TypeScript, JavaScript, Java</p>
+          </details>
+          <details open>
+            <summary>Backend</summary>
+            <p>.NET 8, ASP.NET Core Web API, ASP.NET MVC, REST APIs, Swagger, Entity Framework Core (EF Core)</p>
+          </details>
+          <details open>
+            <summary>Front End &amp; Mobile</summary>
+            <p>Blazor WebAssembly, React, Next.js, Vue.js, HTML, CSS, Flutter</p>
+          </details>
+          <details open>
+            <summary>Databases</summary>
+            <p>SQL Server, PostgreSQL, DynamoDB, MongoDB, Firebase, Azure Table Storage, SQLite</p>
+          </details>
+          <details open>
+            <summary>Cloud</summary>
+            <p>Azure (App Service, Functions, Blob Storage), AWS (Lambda, API Gateway, S3, SQS, EMR)</p>
+          </details>
+        </div>
+        <div>
+          <details open>
+            <summary>DevOps</summary>
+            <p>Git, GitHub Actions, Azure DevOps (Azure Repos, Azure Pipelines), Jenkins, Docker, Kubernetes (Amazon EKS), SonarQube, CI/CD</p>
+          </details>
+          <details open>
+            <summary>Testing &amp; Automation</summary>
+            <p>xUnit, NUnit, pytest, Unit Testing, Integration Testing, Power Automate</p>
+          </details>
+          <details open>
+            <summary>Security &amp; Identity</summary>
+            <p>OAuth 2.0, OpenID Connect, Azure AD, Azure AD B2B, Active Directory, Amazon Cognito, SSO</p>
+          </details>
+          <details open>
+            <summary>Architecture &amp; Delivery</summary>
+            <p>Microservices, Serverless Architecture, Event-Driven Architecture, Domain-Driven Design, MVC, Agile</p>
+          </details>
+          <details open>
+            <summary>AI &amp; Generative AI</summary>
+            <p>Azure OpenAI, OpenAI API, Mistral AI, Amazon SageMaker, AI Agents, Prompt Engineering, LLM Evaluation, Token Metering, Jupyter Notebook</p>
+          </details>
+        </div>
+      </div>
+      <dl class="credentials">
         <div><dt>Certification</dt><dd>AWS Certified Solutions Architect – Associate</dd></div>
         <div><dt>Education</dt><dd>B.S. in Computer Science, Wright State University</dd></div>
       </dl>
